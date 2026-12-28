@@ -86,21 +86,13 @@ Pär downloads and runs open-source AI models locally on your device. The follow
 - **Source:** https://huggingface.co/ggml-org/Qwen2.5-Coder-7B-Q8_0-GGUF
 - **Use in Pär:** qwen2.5 coder 7b q8 0 by ggml-org, used under the apache-2.0 license. Source: https://huggingface.co/ggml-org/Qwen2.5-Coder-7B-Q8_0-GGUF
 
-### NeoHorse 1 9B.Q4 K M
+### APUS OpenJev v1 9B.Q4 K M
 
 - **Authors:** prithivMLmods
 - **License:** apache-2.0
 - **License text:** [legal/apache-2.0-LICENSE.txt](legal/apache-2.0-LICENSE.txt)
-- **Source:** https://huggingface.co/prithivMLmods/NeoHorse-1-9B-GGUF
-- **Use in Pär:** NeoHorse 1 9B.Q4 K M by prithivMLmods, used under the apache-2.0 license. Source: https://huggingface.co/prithivMLmods/NeoHorse-1-9B-GGUF
-
-### qwen2.5 coder 14b instruct q8 0
-
-- **Authors:** ggml-org
-- **License:** apache-2.0
-- **License text:** [legal/apache-2.0-LICENSE.txt](legal/apache-2.0-LICENSE.txt)
-- **Source:** https://huggingface.co/ggml-org/Qwen2.5-Coder-14B-Instruct-Q8_0-GGUF
-- **Use in Pär:** qwen2.5 coder 14b instruct q8 0 by ggml-org, used under the apache-2.0 license. Source: https://huggingface.co/ggml-org/Qwen2.5-Coder-14B-Instruct-Q8_0-GGUF
+- **Source:** https://huggingface.co/prithivMLmods/APUS-OpenJev-v1-9B-GGUF
+- **Use in Pär:** APUS OpenJev v1 9B.Q4 K M by prithivMLmods, used under the apache-2.0 license. Source: https://huggingface.co/prithivMLmods/APUS-OpenJev-v1-9B-GGUF
 
 ### qwen2.5 coder 14b instruct q4 k m
 
@@ -125,6 +117,22 @@ Pär downloads and runs open-source AI models locally on your device. The follow
 - **License text:** [legal/apache-2.0-LICENSE.txt](legal/apache-2.0-LICENSE.txt)
 - **Source:** https://huggingface.co/TheRains/Qwen2.5-32B-Instruct-Q4_K_M-GGUF
 - **Use in Pär:** qwen2.5 32b instruct q4 k m by TheRains, used under the apache-2.0 license. Source: https://huggingface.co/TheRains/Qwen2.5-32B-Instruct-Q4_K_M-GGUF
+
+### NeoHorse 1 9B.Q4 K M
+
+- **Authors:** prithivMLmods
+- **License:** apache-2.0
+- **License text:** [legal/apache-2.0-LICENSE.txt](legal/apache-2.0-LICENSE.txt)
+- **Source:** https://huggingface.co/prithivMLmods/NeoHorse-1-9B-GGUF
+- **Use in Pär:** NeoHorse 1 9B.Q4 K M by prithivMLmods, used under the apache-2.0 license. Source: https://huggingface.co/prithivMLmods/NeoHorse-1-9B-GGUF
+
+### qwen2.5 coder 14b instruct q8 0
+
+- **Authors:** ggml-org
+- **License:** apache-2.0
+- **License text:** [legal/apache-2.0-LICENSE.txt](legal/apache-2.0-LICENSE.txt)
+- **Source:** https://huggingface.co/ggml-org/Qwen2.5-Coder-14B-Instruct-Q8_0-GGUF
+- **Use in Pär:** qwen2.5 coder 14b instruct q8 0 by ggml-org, used under the apache-2.0 license. Source: https://huggingface.co/ggml-org/Qwen2.5-Coder-14B-Instruct-Q8_0-GGUF
 
 ### VibeThinker 3B.Q4 K M
 
@@ -263,6 +271,10 @@ Pär uses the following open-source software to load and run models:
 - **llama.cpp** — used to run GGUF models locally. License: MIT / Business Source License 1.1 (see upstream repository for current terms). https://github.com/ggerganov/llama.cpp
 - **huggingface_hub** — used for resumable model downloads. License: Apache-2.0. https://github.com/huggingface/huggingface_hub
 - **Ollama** — optional integration for local model serving. https://ollama.com/legal/terms
+- **meteorjson** and **meteorjson-orjson** — maintained orjson fork for fast JSON. Licenses: MPL-2.0, Apache-2.0 and MIT. https://github.com/trailofbits/meteorjson
+- **xhtml2pdf** and **tinycss2** — offline HTML/CSS document rendering. Licenses: Apache-2.0 and BSD-3-Clause. https://github.com/xhtml2pdf/xhtml2pdf https://github.com/Kozea/tinycss2
+- **fontTools** — local font subsetting for PDF find-and-replace. License: MIT. https://github.com/fonttools/fonttools
+- **HTML/PDF renderer dependencies** — html5lib, arabic-reshaper, python-bidi, svglib, cssselect2 and webencodings. Their original license texts and metadata are bundled with the desktop sidecar.
 
 ---
 
