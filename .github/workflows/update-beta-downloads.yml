@@ -15,7 +15,6 @@ on:
 
 permissions:
   contents: write
-  actions: write
 
 concurrency:
   group: beta-downloads
@@ -85,12 +84,35 @@ jobs:
             git commit -m 'Update verified beta download snapshot'
             git push origin HEAD:main
           fi
-      - name: Explicitly deploy GitHub Pages
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          gh workflow run static.yml --ref main --repo "$GITHUB_REPOSITORY"
+
+  # Deploy and verify run as separate jobs so no job holds the runner while waiting for another to get it.
+  deploy:
+    needs: update
+    uses: ./.github/workflows/static.yml
+    with:
+      ref: main
+      runner_preference: ${{ inputs.runner_preference }}
+    permissions:
+      actions: read
+      contents: read
+      pages: write
+      id-token: write
+    secrets: inherit
+
+  verify:
+    needs: [runner-selection, deploy]
+    runs-on: ${{ fromJSON(needs.runner-selection.outputs.runs_on) }}
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: '22'
       - name: Verify deployed catalog revision
         run: |
           node --input-type=module <<'JS'
