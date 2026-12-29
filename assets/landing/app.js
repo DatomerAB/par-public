@@ -88,7 +88,7 @@ export function validDownloadCatalog(catalog) {
   // Cache-busted per release so GitHub Pages CDN serves the fresh config.json
   // immediately after a new version is published. The query string is rewritten
   // in place by the update-download-url workflow on every release.
-  const CONFIG_PATH = 'assets/landing/config.json?4d0c192f0de0bf4d6ce0c667742bc22447576e4911b74240e784611d33ec7cfd';
+  const CONFIG_PATH = 'assets/landing/config.json?4fc933f31e40cca07e033def5b35901efe6db4c29761514965dd5339ffccaba4';
 
   // Mobile nav toggle
   const toggle = document.querySelector('.mobile-menu-toggle');
