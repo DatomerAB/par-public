@@ -3,6 +3,17 @@ name: Deploy static site to GitHub Pages
 on:
   push:
     branches: [main]
+  workflow_call:
+    inputs:
+      ref:
+        type: string
+        default: main
+      runner_preference:
+        type: string
+        default: ''
+      wait_minutes:
+        type: number
+        default: 30
   workflow_dispatch:
     inputs:
       runner_preference:
@@ -47,6 +58,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          # A caller commits to main first, so its triggering commit is already stale.
+          ref: ${{ inputs.ref || github.sha }}
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Ensure GNU tar is available on macOS
