@@ -224,13 +224,13 @@ Pär downloads and runs open-source AI models locally on your device. The follow
 
 ## Embedding models
 
-### Nomic Embed v1.5
+### Nomic Embed v2 MoE
 
 - **Authors:** Nomic, Inc.
 - **License:** apache-2.0
 - **License text:** [legal/apache-2.0-LICENSE.txt](legal/apache-2.0-LICENSE.txt)
-- **Source:** https://huggingface.co/nomic-ai/nomic-embed-text-v1.5-GGUF
-- **Use in Pär:** Nomic Embed v1.5 by Nomic, Inc., used under the apache-2.0 license. Source: https://huggingface.co/nomic-ai/nomic-embed-text-v1.5-GGUF
+- **Source:** https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe-GGUF
+- **Use in Pär:** Nomic Embed v2 MoE by Nomic, Inc., used under the apache-2.0 license. Source: https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe-GGUF
 
 ## Optional Ollama integration
 
