@@ -6,13 +6,13 @@ Pär downloads and runs open-source AI models locally on your device. The follow
 
 ## Open-source models bundled or downloadable by Pär
 
-### qwen2.5 coder 3b instruct q4 k m
+### Qwen3.5 4B Q4 K M
 
-- **Authors:** bocalan
-- **License:** other
-- **License text:** [legal/other-LICENSE.txt](legal/other-LICENSE.txt)
-- **Source:** https://huggingface.co/bocalan/Qwen2.5-Coder-3B-Instruct-Q4_K_M-GGUF
-- **Use in Pär:** qwen2.5 coder 3b instruct q4 k m by bocalan, used under the other license. Source: https://huggingface.co/bocalan/Qwen2.5-Coder-3B-Instruct-Q4_K_M-GGUF
+- **Authors:** Qwen (GGUF by unsloth)
+- **License:** apache-2.0
+- **License text:** [legal/apache-2.0-LICENSE.txt](legal/apache-2.0-LICENSE.txt)
+- **Source:** https://huggingface.co/unsloth/Qwen3.5-4B-GGUF
+- **Use in Pär:** Qwen3.5 4B Q4 K M by Qwen (GGUF by unsloth), used under the apache-2.0 license. Source: https://huggingface.co/unsloth/Qwen3.5-4B-GGUF
 
 ### Orion 9B Agentic CodeCore Merge.Q4 K M
 
@@ -118,14 +118,6 @@ Pär downloads and runs open-source AI models locally on your device. The follow
 - **Source:** https://huggingface.co/ggml-org/Qwen2.5-Coder-14B-Instruct-Q8_0-GGUF
 - **Use in Pär:** qwen2.5 coder 14b instruct q8 0 by ggml-org, used under the apache-2.0 license. Source: https://huggingface.co/ggml-org/Qwen2.5-Coder-14B-Instruct-Q8_0-GGUF
 
-### VibeThinker 3B.Q4 K M
-
-- **Authors:** prithivMLmods
-- **License:** mit
-- **License text:** [legal/mit-LICENSE.txt](legal/mit-LICENSE.txt)
-- **Source:** https://huggingface.co/prithivMLmods/VibeThinker-3B-GGUF
-- **Use in Pär:** VibeThinker 3B.Q4 K M by prithivMLmods, used under the mit license. Source: https://huggingface.co/prithivMLmods/VibeThinker-3B-GGUF
-
 ### qwen3 0.6b fp16
 
 - **Authors:** gvij
@@ -157,14 +149,6 @@ Pär downloads and runs open-source AI models locally on your device. The follow
 - **License text:** [legal/apache-2.0-LICENSE.txt](legal/apache-2.0-LICENSE.txt)
 - **Source:** https://huggingface.co/ATH-MaaS/Marco-DeepResearch-8B-i1-GGUF
 - **Use in Pär:** Marco DeepResearch 8B i1 by ATH-MaaS, used under the apache-2.0 license. Source: https://huggingface.co/ATH-MaaS/Marco-DeepResearch-8B-i1-GGUF
-
-### Ornstein Hermes 3.6 27b SABER
-
-- **Authors:** GestaltLabs
-- **License:** other
-- **License text:** [legal/other-LICENSE.txt](legal/other-LICENSE.txt)
-- **Source:** https://huggingface.co/GestaltLabs/Ornstein-Hermes-3.6-27B-SABER-GGUF
-- **Use in Pär:** Ornstein Hermes 3.6 27b SABER by GestaltLabs, used under the other license. Source: https://huggingface.co/GestaltLabs/Ornstein-Hermes-3.6-27B-SABER-GGUF
 
 ### NeoHorse 1 4B.Q4 K M
 
