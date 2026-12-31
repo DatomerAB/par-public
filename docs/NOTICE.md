@@ -78,14 +78,6 @@ Pär downloads and runs open-source AI models locally on your device. The follow
 - **Source:** https://huggingface.co/ggml-org/Qwen2.5-Coder-7B-Instruct-Q8_0-GGUF
 - **Use in Pär:** qwen2.5 coder 7b instruct q8 0 by ggml-org, used under the apache-2.0 license. Source: https://huggingface.co/ggml-org/Qwen2.5-Coder-7B-Instruct-Q8_0-GGUF
 
-### APUS OpenJev v1 9B.Q4 K M
-
-- **Authors:** prithivMLmods
-- **License:** apache-2.0
-- **License text:** [legal/apache-2.0-LICENSE.txt](legal/apache-2.0-LICENSE.txt)
-- **Source:** https://huggingface.co/prithivMLmods/APUS-OpenJev-v1-9B-GGUF
-- **Use in Pär:** APUS OpenJev v1 9B.Q4 K M by prithivMLmods, used under the apache-2.0 license. Source: https://huggingface.co/prithivMLmods/APUS-OpenJev-v1-9B-GGUF
-
 ### qwen2.5 coder 14b instruct q4 k m
 
 - **Authors:** itlwas
