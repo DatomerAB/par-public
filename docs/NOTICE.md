@@ -78,14 +78,6 @@ Pär downloads and runs open-source AI models locally on your device. The follow
 - **Source:** https://huggingface.co/ggml-org/Qwen2.5-Coder-7B-Instruct-Q8_0-GGUF
 - **Use in Pär:** qwen2.5 coder 7b instruct q8 0 by ggml-org, used under the apache-2.0 license. Source: https://huggingface.co/ggml-org/Qwen2.5-Coder-7B-Instruct-Q8_0-GGUF
 
-### qwen2.5 coder 7b q8 0
-
-- **Authors:** ggml-org
-- **License:** apache-2.0
-- **License text:** [legal/apache-2.0-LICENSE.txt](legal/apache-2.0-LICENSE.txt)
-- **Source:** https://huggingface.co/ggml-org/Qwen2.5-Coder-7B-Q8_0-GGUF
-- **Use in Pär:** qwen2.5 coder 7b q8 0 by ggml-org, used under the apache-2.0 license. Source: https://huggingface.co/ggml-org/Qwen2.5-Coder-7B-Q8_0-GGUF
-
 ### APUS OpenJev v1 9B.Q4 K M
 
 - **Authors:** prithivMLmods
@@ -182,14 +174,6 @@ Pär downloads and runs open-source AI models locally on your device. The follow
 - **Source:** https://huggingface.co/GestaltLabs/Ornstein-Hermes-3.6-27B-SABER-GGUF
 - **Use in Pär:** Ornstein Hermes 3.6 27b SABER by GestaltLabs, used under the other license. Source: https://huggingface.co/GestaltLabs/Ornstein-Hermes-3.6-27B-SABER-GGUF
 
-### qwen2.5 coder 7b q4 k m
-
-- **Authors:** itlwas
-- **License:** apache-2.0
-- **License text:** [legal/apache-2.0-LICENSE.txt](legal/apache-2.0-LICENSE.txt)
-- **Source:** https://huggingface.co/itlwas/Qwen2.5-Coder-7B-Q4_K_M-GGUF
-- **Use in Pär:** qwen2.5 coder 7b q4 k m by itlwas, used under the apache-2.0 license. Source: https://huggingface.co/itlwas/Qwen2.5-Coder-7B-Q4_K_M-GGUF
-
 ### NeoHorse 1 4B.Q4 K M
 
 - **Authors:** prithivMLmods
@@ -213,14 +197,6 @@ Pär downloads and runs open-source AI models locally on your device. The follow
 - **License text:** [legal/apache-2.0-LICENSE.txt](legal/apache-2.0-LICENSE.txt)
 - **Source:** https://huggingface.co/Edge-Quant/Nanbeige4.1-3B-Q8_0-GGUF
 - **Use in Pär:** nanbeige4.1 3b q8 0 by Edge-Quant, used under the apache-2.0 license. Source: https://huggingface.co/Edge-Quant/Nanbeige4.1-3B-Q8_0-GGUF
-
-### qwen2.5 coder 1.5b q8 0
-
-- **Authors:** ggml-org
-- **License:** apache-2.0
-- **License text:** [legal/apache-2.0-LICENSE.txt](legal/apache-2.0-LICENSE.txt)
-- **Source:** https://huggingface.co/ggml-org/Qwen2.5-Coder-1.5B-Q8_0-GGUF
-- **Use in Pär:** qwen2.5 coder 1.5b q8 0 by ggml-org, used under the apache-2.0 license. Source: https://huggingface.co/ggml-org/Qwen2.5-Coder-1.5B-Q8_0-GGUF
 
 ## Embedding models
 
